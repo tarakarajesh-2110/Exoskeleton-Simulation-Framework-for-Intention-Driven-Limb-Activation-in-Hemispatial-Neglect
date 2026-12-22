@@ -1,0 +1,7 @@
+<library path="exo_gravity_pd_controller">
+  <class name="exo_gravity_pd_controller/ExoGravityPDController"
+         type="exo_gravity_pd_controller::ExoGravityPDController"
+         base_class_type="controller_interface::ControllerInterface">
+    <description>5-DOF Gravity Compensated PD Controller</description>
+  </class>
+</library>
